@@ -34,19 +34,19 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/valkey-io/valkey/pull/5388">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22" width="100%">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="100%">
       </a>
       <br>
       <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/%235388-open-238636?style=flat-square&logo=github&labelColor=222222"></a>
-      <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/bench-SET%20up%20to%20%2B25%25-F05032?style=flat-square&logo=speedtest&logoColor=white&labelColor=222222"></a>
+      <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/bench-SET%20%2B25%25-1f6feb?style=flat-square&logo=speedtest&logoColor=white&labelColor=222222" title="Measured with 3M TTL keys, pipeline 32, Apple arm64"></a>
       <br>
-      <sub>Skipped the expires-table lookup in <code>setKey</code> for keys without a TTL<br>(benchmarked with 3M TTL keys, pipelined)</sub>
+      <sub>Skipped expires lookup in <code>setKey</code> for non-TTL keys</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/spring-projects/spring-ai/pull/3773">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=spring-projects&repo=spring-ai&theme=github_dark&hide_border=true&bg_color=161b22" width="100%">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=spring-projects&repo=spring-ai&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="100%">
       </a>
       <br>
       <a href="https://github.com/spring-projects/spring-ai/pull/3773"><img src="https://img.shields.io/badge/%233773-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
