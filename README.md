@@ -1,4 +1,10 @@
-![header](assets/header.svg)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&animation=fadeIn&section=footer)
+
+<div align="center">
+
+<img src="assets/icons/dog.svg" width="30">&nbsp;&nbsp;<img src="assets/icons/paw.svg" width="30">&nbsp;&nbsp;<img src="assets/icons/bone.svg" width="30">
+
+</div>
 
 <div align="center">
 
