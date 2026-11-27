@@ -1,8 +1,8 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&animation=fadeIn&section=footer&text=🐶🐾🦴&fontAlign=70)
+![header](assets/header.svg)
 
 <div align="center">
 
-### 🛠 Tech Stack
+### <img src="assets/icons/gear.svg" width="22" align="absmiddle"> Tech Stack
 
 <img src="https://img.shields.io/badge/Kotlin-%23222222?style=for-the-badge&logo=kotlin&logoColor=7F52FF">
 <img src="https://img.shields.io/badge/Spring%20Boot-%23222222?style=for-the-badge&logo=springboot&logoColor=6DB33F">
@@ -10,9 +10,9 @@
 
 <br><br>
 
-### 💼 Experience
+### <img src="assets/icons/briefcase.svg" width="22" align="absmiddle"> Experience
 
-| 🏢 | Organization | Period | Role |
+| <img src="assets/icons/building.svg" width="20" align="absmiddle"> | Organization | Period | Role |
 |:-:|:-:|:-:|:-:|
 | <img src="https://github.com/PV-PowerVoice.png" width="28"> | [**powervoice**](https://github.com/PV-PowerVoice) | `2026.04 – Present` | Software Engineer |
 | <img src="https://github.com/lookpin.png" width="28"> | [**lookpin**](https://github.com/lookpin) | `2026.02 – 2026.03` | Backend Developer |
@@ -20,17 +20,17 @@
 
 <br>
 
-### 🎓 Education & Etc.
+### <img src="assets/icons/cap.svg" width="22" align="absmiddle"> Education & Etc.
 
-| 📌 | Name | Period | Note |
+| <img src="assets/icons/pin.svg" width="20" align="absmiddle"> | Name | Period | Note |
 |:-:|:-:|:-:|:-:|
-| 📚 | [**티맥스티베로 캠퍼스SW아카데미 (TABA)**](http://taba.kr/) | `2023.09 – 2023.12` | 4기 수료, 우수교육생 |
-| 🪖 | [**공군 정보보호병**](https://www.mma.go.kr/contents.do?mc=mma0000465) | `2020.12 – 2022.09` | 821기 만기전역 |
-| 🏫 | [**단국대학교 소프트웨어학과**](https://cms.dankook.ac.kr/web/sw) | `2020.03 – 2025.08` | 졸업 |
+| <img src="assets/icons/books.svg" width="24" align="absmiddle"> | [**티맥스티베로 캠퍼스SW아카데미 (TABA)**](http://taba.kr/) | `2023.09 – 2023.12` | 4기 수료, 우수교육생 |
+| <img src="assets/icons/helmet.svg" width="24" align="absmiddle"> | [**공군 정보보호병**](https://www.mma.go.kr/contents.do?mc=mma0000465) | `2020.12 – 2022.09` | 821기 만기전역 |
+| <img src="assets/icons/school.svg" width="24" align="absmiddle"> | [**단국대학교 소프트웨어학과**](https://cms.dankook.ac.kr/web/sw) | `2020.03 – 2025.08` | 졸업 |
 
 <br>
 
-### 🌱 Open Source Contributions
+### <img src="assets/icons/sprout.svg" width="22" align="absmiddle"> Open Source Contributions
 
 <table>
   <tr>
