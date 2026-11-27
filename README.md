@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/icons/dog.svg" width="30">&nbsp;&nbsp;<img src="assets/icons/paw.svg" width="30">&nbsp;&nbsp;<img src="assets/icons/bone.svg" width="30">
+<img src="assets/icons/dog.svg" width="40">&nbsp;&nbsp;<img src="assets/icons/paw.svg" width="40">&nbsp;&nbsp;<img src="assets/icons/bone.svg" width="40">
 
 </div>
 
