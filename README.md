@@ -45,7 +45,8 @@
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="360">
       </a>
       <br>
-      <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/%235388-open-238636?style=flat-square&logo=github&labelColor=222222"></a>
+      <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/%235388-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
+      <a href="https://github.com/valkey-io/valkey/commit/fc5ff1fc89b8a5d277cae8646db556e2832b3031"><img src="https://img.shields.io/badge/commit-fc5ff1f-222222?style=flat-square&logo=git&logoColor=F05032"></a>
       <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/bench-SET%20%2B25%25-1f6feb?style=flat-square&logo=speedtest&logoColor=white&labelColor=222222" title="Measured with 3M TTL keys, pipeline 32, Apple arm64"></a>
       <br>
       <sub>Skipped expires lookup in <code>setKey</code> for non-TTL keys</sub>
