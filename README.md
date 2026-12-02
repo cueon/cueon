@@ -18,6 +18,8 @@
 
 ### <img src="assets/icons/briefcase.svg" width="22" align="absmiddle"> Experience
 
+<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcareer-badge.jkw5033.workers.dev%2Fcareer.json&style=flat-square&labelColor=222222" alt="Career">
+
 | <img src="assets/icons/building.svg" width="20" align="absmiddle"> | Organization | Period | Role |
 |:-:|:-:|:-:|:-:|
 | <img src="https://github.com/PV-PowerVoice.png" width="28"> | [**powervoice**](https://github.com/PV-PowerVoice) | `2026.04 – Present` | Software Engineer |
