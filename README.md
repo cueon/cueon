@@ -22,9 +22,9 @@
 
 | <img src="assets/icons/building.svg" width="20" align="absmiddle"> | Organization | Period | Role |
 |:-:|:-:|:-:|:-:|
-| <img src="https://github.com/PV-PowerVoice.png" width="28"> | [**powervoice**](https://github.com/PV-PowerVoice) | `2026.04 – Present` | Software Engineer |
-| <img src="https://github.com/lookpin.png" width="28"> | [**lookpin**](https://github.com/lookpin) | `2026.02 – 2026.03` | Backend Developer |
-| <img src="https://github.com/TriCo-Cube.png" width="28"> | [**tricocube**](https://github.com/TriCo-Cube) | `2025.09 – 2026.01` | Software Engineer |
+| <img src="https://github.com/PV-PowerVoice.png" width="28"> | [**powervoice**](https://github.com/PV-PowerVoice) | `2026.04 – Present` | Software Engineer <!-- 2026-04-01 ~ present --> |
+| <img src="https://github.com/lookpin.png" width="28"> | [**lookpin**](https://github.com/lookpin) | `2026.02 – 2026.03` | Backend Developer <!-- 2026-02-02 ~ 2026-03-31 --> |
+| <img src="https://github.com/TriCo-Cube.png" width="28"> | [**tricocube**](https://github.com/TriCo-Cube) | `2025.09 – 2026.01` | Software Engineer <!-- 2025-09-15 ~ 2026-01-31 --> |
 
 <br>
 
