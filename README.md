@@ -41,6 +41,16 @@
 <table>
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/valkey-io/valkey/pull/5690">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="360">
+      </a>
+      <br>
+      <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/%235690-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
+      <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/fix-stale%20client%20cache-d29922?style=flat-square&logo=databricks&logoColor=white&labelColor=222222" title="SWAPDB left client-side-caching clients with stale values; now invalidates like FLUSHDB"></a>
+      <br>
+      <sub>Sent client-tracking invalidation on <code>SWAPDB</code></sub>
+    </td>
+    <td align="center" valign="top">
       <a href="https://github.com/valkey-io/valkey/pull/5388">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="360">
       </a>
@@ -49,16 +59,6 @@
       <a href="https://github.com/valkey-io/valkey/pull/5388"><img src="https://img.shields.io/badge/bench-SET%20%2B25%25-1f6feb?style=flat-square&logo=speedtest&logoColor=white&labelColor=222222" title="Measured with 3M TTL keys, pipeline 32, Apple arm64"></a>
       <br>
       <sub>Skipped expires lookup in <code>setKey</code> for non-TTL keys</sub>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/valkey-io/valkey/pull/5690">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=valkey-io&repo=valkey&theme=github_dark&hide_border=true&bg_color=161b22&description_lines_count=2" width="360">
-      </a>
-      <br>
-      <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/%235690-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
-      <a href="https://github.com/valkey-io/valkey/commit/41f873f020e99d3990e8319b44f3a7dad8458de5"><img src="https://img.shields.io/badge/commit-41f873f-222222?style=flat-square&logo=git&logoColor=F05032"></a>
-      <br>
-      <sub>Sent client-tracking invalidation on <code>SWAPDB</code></sub>
     </td>
   </tr>
   <tr>
