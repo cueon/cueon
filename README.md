@@ -18,7 +18,7 @@
 
 ### <img src="assets/icons/briefcase.svg" width="22" align="absmiddle"> Experience
 
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcareer-badge.jkw5033.workers.dev%2Fcareer.json&style=flat-square&labelColor=222222" alt="Career">
+<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcareer-badge.jkw5033.workers.dev%2Fcareer.json&style=flat-square&labelColor=222222&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0xMiA3djVsMyAyIi8%2BPC9zdmc%2B" alt="Career">
 
 | <img src="assets/icons/building.svg" width="20" align="absmiddle"> | Organization | Period | Role |
 |:-:|:-:|:-:|:-:|
