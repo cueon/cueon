@@ -56,6 +56,7 @@
       </a>
       <br>
       <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/%235690-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
+      <a href="https://github.com/valkey-io/valkey/commit/41f873f020e99d3990e8319b44f3a7dad8458de5"><img src="https://img.shields.io/badge/commit-41f873f-222222?style=flat-square&logo=git&logoColor=F05032"></a>
       <br>
       <sub>Sent client-tracking invalidation on <code>SWAPDB</code></sub>
     </td>
