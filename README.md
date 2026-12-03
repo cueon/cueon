@@ -40,6 +40,13 @@
 <img src="https://readme-api.jkw5033.workers.dev/card?repo=valkey-io/valkey" width="340">
 </a>
 <br>
+<a href="https://github.com/valkey-io/valkey/pull/5732"><img src="https://img.shields.io/badge/%235732-open-3fb950?style=flat-square&logo=github&labelColor=222222"></a>
+<a href="https://github.com/valkey-io/valkey/pull/5732"><img src="https://img.shields.io/badge/fix-GEO%20decode-1f6feb?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjE0IiByeD0iNSIgcnk9IjYiIGZpbGw9IndoaXRlIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI2LjUiIHI9IjIuNSIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNNyAxMUgzTTcgMTZIM00xNyAxMWg0TTE3IDE2aDRNOCA3TDUuNSA0LjVNMTYgN2wyLjUtMi41Ii8%2BPC9zdmc%2B&labelColor=222222" title="decodeGeohash cast of out-of-range scores to uint64_t was undefined; now returns nil/error"></a>
+<br>
+<sub>Fixed undefined cast of out-of-range scores in GEO decoding</sub>
+
+<p><sub>&nbsp;</sub></p>
+
 <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/%235690-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
 <a href="https://github.com/valkey-io/valkey/pull/5690"><img src="https://img.shields.io/badge/fix-stale%20client%20cache-1f6feb?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjE0IiByeD0iNSIgcnk9IjYiIGZpbGw9IndoaXRlIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI2LjUiIHI9IjIuNSIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNNyAxMUgzTTcgMTZIM00xNyAxMWg0TTE3IDE2aDRNOCA3TDUuNSA0LjVNMTYgN2wyLjUtMi41Ii8%2BPC9zdmc%2B&labelColor=222222" title="SWAPDB left client-side-caching clients with stale values; now invalidates like FLUSHDB"></a>
 <br>
