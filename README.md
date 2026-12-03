@@ -10,11 +10,11 @@
 
 ### <img src="assets/icons/gear.svg" width="22" align="absmiddle"> Tech Stack
 
-<img src="https://img.shields.io/badge/Kotlin-%23222222?style=for-the-badge&logo=kotlin&logoColor=7F52FF">
-<img src="https://img.shields.io/badge/Spring%20Boot-%23222222?style=for-the-badge&logo=springboot&logoColor=6DB33F">
-<img src="https://img.shields.io/badge/Kubernetes-%23222222?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
+<img src="https://img.shields.io/badge/Kotlin-%230f2a47?style=for-the-badge&logo=kotlin&logoColor=7F52FF">
+<img src="https://img.shields.io/badge/Spring%20Boot-%230f2a47?style=for-the-badge&logo=springboot&logoColor=6DB33F">
+<img src="https://img.shields.io/badge/Kubernetes-%230f2a47?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
 
-<br><br>
+<img src="assets/snow-divider.svg" alt="" width="100%">
 
 ### <img src="assets/icons/briefcase.svg" width="22" align="absmiddle"> Experience
 
@@ -24,7 +24,7 @@
 
 
 
-<br>
+<img src="assets/snow-divider.svg" alt="" width="100%">
 
 ### <img src="assets/icons/cap.svg" width="22" align="absmiddle"> Education & Etc.
 
@@ -32,7 +32,7 @@
 
 
 
-<br>
+<img src="assets/snow-divider.svg" alt="" width="100%">
 
 ### <img src="assets/icons/sprout.svg" width="22" align="absmiddle"> Open Source Contributions
 
