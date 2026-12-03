@@ -75,5 +75,5 @@
 <a href="https://github.com/spring-projects/spring-ai/pull/3773"><img src="https://img.shields.io/badge/%233773-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
 <a href="https://github.com/spring-projects/spring-ai/commit/3fee79a77b13a2cbd89369431ae48028454fca9c"><img src="https://img.shields.io/badge/commit-3fee79a-222222?style=flat-square&logo=git&logoColor=F05032"></a>
 <br>
-<sub>Improved maintainability of <code>VectorStoreChatMemoryAdvisor</code></sub>
+<sub>Simplified <code>VectorStoreChatMemoryAdvisor</code> code</sub>
 
