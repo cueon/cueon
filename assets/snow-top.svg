@@ -4,6 +4,7 @@
   <title id="title">Winter night sky with falling snow</title>
   <desc id="desc">A quiet navy winter sky with softly glowing stars and falling snow.</desc>
   <defs>
+    <mask id="moon-cut" maskUnits="userSpaceOnUse" x="900" y="0" width="220" height="180"><rect x="900" y="0" width="220" height="180" fill="#fff"/><circle cx="1024" cy="60" r="34" fill="#000"/></mask>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#071426"/>
       <stop offset=".52" stop-color="#102b49"/>
@@ -21,8 +22,7 @@
 
   <rect width="1200" height="320" rx="18" fill="url(#sky)"/>
   <circle cx="930" cy="65" r="145" fill="url(#glow)" filter="url(#blur)"/>
-  <circle cx="1010" cy="72" r="34" fill="#eaf6ff" opacity=".92"/>
-  <circle cx="1024" cy="60" r="34" fill="#102b49"/>
+  <circle cx="1010" cy="72" r="34" fill="#eaf6ff" opacity=".92" mask="url(#moon-cut)"/>
 
   <!-- distant winter hills -->
   <path d="M0 250 Q130 195 260 242 T520 235 T790 244 T1050 220 T1200 238 V320 H0Z"
