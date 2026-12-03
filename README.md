@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&animation=fadeIn&section=footer)
+<img src="assets/snow-top.svg" alt="Winter night sky with falling snow" width="100%">
 
 <div align="center">
 
@@ -77,3 +77,8 @@
 <br>
 <sub>Simplified <code>VectorStoreChatMemoryAdvisor</code> code</sub>
 
+<p>&nbsp;</p>
+
+</div>
+
+<img src="assets/snow-bottom.svg" alt="" width="100%">

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="130" viewBox="0 0 1200 130" role="img"
+     aria-labelledby="title desc">
+  <title id="title">Snowy hills</title>
+  <desc id="desc">Dark winter hills with a little snow falling.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".52" stop-color="#102b49"/>
+      <stop offset="1" stop-color="#183b59"/>
+    </linearGradient>
+    <g id="flake" fill="#e8f6ff"><circle r="2.1"/></g>
+  </defs>
+
+  <rect width="1200" height="130" rx="18" fill="url(#sky)"/>
+
+  <!-- hills, same shapes as the top banner -->
+  <g transform="translate(0 -190)">
+    <path d="M0 250 Q130 195 260 242 T520 235 T790 244 T1050 220 T1200 238 V320 H0Z" fill="#0a1c31" opacity=".78"/>
+    <path d="M0 276 Q180 225 350 270 T700 263 T1000 270 T1200 250 V320 H0Z" fill="#061322" opacity=".9"/>
+  </g>
+
+  <!-- a little snow -->
+  <g opacity=".9">
+    <g>
+      <use xlink:href="#flake" x="65" y="-20"/><use xlink:href="#flake" x="215" y="35"/>
+      <use xlink:href="#flake" x="365" y="-45"/><use xlink:href="#flake" x="515" y="10"/>
+      <use xlink:href="#flake" x="665" y="-30"/><use xlink:href="#flake" x="815" y="40"/>
+      <use xlink:href="#flake" x="965" y="-15"/><use xlink:href="#flake" x="1115" y="25"/>
+      <animateTransform attributeName="transform" type="translate" from="0 -40" to="0 160" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity=".7">
+      <use xlink:href="#flake" x="140" y="-10"/><use xlink:href="#flake" x="290" y="30"/>
+      <use xlink:href="#flake" x="440" y="-35"/><use xlink:href="#flake" x="590" y="20"/>
+      <use xlink:href="#flake" x="740" y="-25"/><use xlink:href="#flake" x="890" y="45"/>
+      <use xlink:href="#flake" x="1040" y="-5"/>
+      <animateTransform attributeName="transform" type="translate" from="0 -60" to="0 160" dur="14s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
