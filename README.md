@@ -40,7 +40,7 @@
 <img src="https://readme-api.jkw5033.workers.dev/card?repo=valkey-io/valkey" width="340">
 </a>
 <br>
-<a href="https://github.com/valkey-io/valkey/pull/5734"><img src="https://img.shields.io/badge/%235734-open-3fb950?style=flat-square&logo=github&labelColor=222222"></a>
+<a href="https://github.com/valkey-io/valkey/pull/5734"><img src="https://img.shields.io/badge/%235734-merged-8957e5?style=flat-square&logo=github&labelColor=222222"></a>
 <a href="https://github.com/valkey-io/valkey/pull/5734"><img src="https://img.shields.io/badge/fix-FAST%20expire%20cycle-1f6feb?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjE0IiByeD0iNSIgcnk9IjYiIGZpbGw9IndoaXRlIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI2LjUiIHI9IjIuNSIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNNyAxMUgzTTcgMTZIM00xNyAxMWg0TTE3IDE2aDRNOCA3TDUuNSA0LjVNMTYgN2wyLjUtMi41Ii8%2BPC9zdmc%2B&labelColor=222222" title="FAST expire cycle compared a 0-1 fraction with a percentage, so a high stale ratio never triggered it"></a>
 <br>
 <sub>Fixed FAST expire cycle ignoring a high stale percentage</sub>
