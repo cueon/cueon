@@ -1,4 +1,7 @@
-<img src="assets/snow-top.svg" alt="Winter night sky with falling snow" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Winter night sky with a small cabin" width="100%">
+</picture>
 
 <div align="center">
 
@@ -14,7 +17,10 @@
 <img src="https://img.shields.io/badge/Spring%20Boot-%230f2a47?style=for-the-badge&logo=springboot&logoColor=6DB33F">
 <img src="https://img.shields.io/badge/Kubernetes-%230f2a47?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
 
-<img src="assets/snow-divider.svg" alt="" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snow-divider.svg">
+  <img src="assets/snow-divider-light.svg" alt="" width="100%">
+</picture>
 
 ### <img src="assets/icons/briefcase.svg" width="22" align="absmiddle"> Experience
 
@@ -24,7 +30,10 @@
 
 
 
-<img src="assets/snow-divider.svg" alt="" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snow-divider.svg">
+  <img src="assets/snow-divider-light.svg" alt="" width="100%">
+</picture>
 
 ### <img src="assets/icons/cap.svg" width="22" align="absmiddle"> Education & Etc.
 
@@ -32,7 +41,10 @@
 
 
 
-<img src="assets/snow-divider.svg" alt="" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snow-divider.svg">
+  <img src="assets/snow-divider-light.svg" alt="" width="100%">
+</picture>
 
 ### <img src="assets/icons/sprout.svg" width="22" align="absmiddle"> Open Source Contributions
 
@@ -81,4 +93,7 @@
 
 </div>
 
-<img src="assets/snow-bottom.svg" alt="" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snow-bottom.svg">
+  <img src="assets/snow-bottom-light.svg" alt="" width="100%">
+</picture>
