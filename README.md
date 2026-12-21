@@ -13,9 +13,9 @@
 
 ### <img src="assets/icons/gear.svg" width="22" align="absmiddle"> Tech Stack
 
-<img src="https://img.shields.io/badge/Kotlin-%230f2a47?style=for-the-badge&logo=kotlin&logoColor=7F52FF">
-<img src="https://img.shields.io/badge/Spring%20Boot-%230f2a47?style=for-the-badge&logo=springboot&logoColor=6DB33F">
-<img src="https://img.shields.io/badge/Kubernetes-%230f2a47?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kotlin-%230f2a47?style=for-the-badge&logo=kotlin&logoColor=7F52FF"><img src="https://img.shields.io/badge/Kotlin-%23d6ebfb?style=for-the-badge&logo=kotlin&logoColor=7F52FF"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Spring%20Boot-%230f2a47?style=for-the-badge&logo=springboot&logoColor=6DB33F"><img src="https://img.shields.io/badge/Spring%20Boot-%23d6ebfb?style=for-the-badge&logo=springboot&logoColor=6DB33F"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kubernetes-%230f2a47?style=for-the-badge&logo=kubernetes&logoColor=326CE5"><img src="https://img.shields.io/badge/Kubernetes-%23d6ebfb?style=for-the-badge&logo=kubernetes&logoColor=326CE5"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snow-divider.svg">
